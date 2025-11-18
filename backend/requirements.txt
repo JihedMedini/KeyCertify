@@ -1,0 +1,22 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.9
+pillow>=10.0.0  # Use --only-binary :all: for Windows wheel
+pytesseract==0.3.10
+opencv-python>=4.10.0  # Updated to support numpy 2.x
+python-dotenv>=1.0.0
+pydantic>=2.10.0
+pydantic-settings>=2.1.0
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.10
+cryptography>=42.0.0
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.0,<5.0.0  # Compatible with passlib 1.7.4
+openai>=1.12.0
+langchain>=0.3.0  # Updated to support numpy 2.x
+numpy>=2.0.0  # Python 3.13 compatible
+aiofiles==23.2.1
+pdf2image==1.17.0
+email-validator>=2.0.0
+
